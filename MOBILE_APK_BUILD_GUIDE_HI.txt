@@ -1,0 +1,19 @@
+ABHI CLASS APK - मोबाइल से बनाने का तरीका
+
+ध्यान दें: यह अभी शुरुआती Android app prototype है। Login, OTP, असली वीडियो/Live class,
+PDF hosting, online tests/results, payment और admin dashboard के लिए backend व सेवाएँ
+अलग से जोड़नी और test करनी होंगी।
+
+मोबाइल से APK build करने के लिए:
+1. ZIP को डाउनलोड करके Extract करें।
+2. GitHub पर अपना account बनाएं या sign in करें।
+3. New repository बनाएं, नाम: abhi-class-app
+4. Extract किए गए project की सभी files/folders repository में upload करें।
+   .github/workflows/android-apk.yml भी upload होना चाहिए।
+5. Repository में Actions tab खोलें।
+6. "Build ABHI CLASS APK" workflow चुनें और Run workflow दबाएं।
+7. Build पूरा होने पर workflow run खोलें, Artifacts में ABHI-CLASS-debug-apk डाउनलोड करें।
+8. ZIP artifact extract करें। app-debug.apk मिलेगा।
+
+अगर build fail हो, Actions के error log का screenshot भेजें।
+यह debug APK है, Play Store release के लिए signed release build अलग से चाहिए।
